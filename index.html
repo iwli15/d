@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemex Portfolio | محمد الظرافي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* --- الهيدر (شريط التنقل) --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo { font-size: 22px; font-weight: 900; }
+        .logo span { color: #ff9d00; }
+
+        nav ul { display: flex; list-style: none; gap: 25px; }
+        nav ul li a { text-decoration: none; color: #ddd; font-size: 14px; transition: 0.3s; }
+        nav ul li a:hover { color: #ff9d00; }
+
+        .btn-contact {
+            background: #ff9d00;
+            color: #000;
+            padding: 8px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- القسم الأول: Hero Section --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            background: radial-gradient(circle, #1a1a1a 0%, #000 100%);
+        }
+
+        .hero-big-text {
+            font-size: 20vw;
+            font-weight: 900;
+            color: #ff9d00;
+            position: absolute;
+            z-index: 1;
+            opacity: 0.9;
+            letter-spacing: -5px;
+            user-select: none;
+        }
+
+        .hero-img {
+            height: 90%;
+            position: absolute;
+            bottom: 0;
+            z-index: 2;
+        }
+
+        .bottom-fade {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(to top, #000, transparent);
+            z-index: 3;
+        }
+
+        /* --- القسم الثاني: About Section --- */
+        .about-section {
+            padding: 100px 10%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .about-image-side {
+            position: relative;
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle-bg {
+            width: 380px;
+            height: 380px;
+            background-color: #ff9d00;
+            border-radius: 50%;
+            position: absolute;
+            z-index: 1;
+        }
+
+        .about-img {
+            height: 500px;
+            position: relative;
+            z-index: 2;
+            filter: grayscale(100%);
+        }
+
+        .stats-badge {
+            position: absolute;
+            bottom: -30px;
+            z-index: 3;
+            text-align: center;
+        }
+
+        .stats-badge h2 { font-size: 3rem; color: #ff9d00; font-weight: 900; }
+        .stats-badge p { font-size: 1.1rem; font-weight: bold; }
+
+        .about-text-side { flex: 1; }
+        .about-text-side h3 { font-size: 3rem; margin-bottom: 20px; font-weight: 900; line-height: 1.2; }
+        .about-text-side h3 span { color: #ff9d00; }
+        .about-text-side .desc { font-size: 1.1rem; color: #ccc; line-height: 1.8; margin-bottom: 30px; }
+
+        .social-links { display: flex; gap: 20px; font-size: 1.6rem; }
+        .social-links i { color: #fff; cursor: pointer; transition: 0.3s; }
+        .social-links i:hover { color: #ff9d00; transform: translateY(-5px); }
+
+        /* موبايل */
+        @media (max-width: 900px) {
+            header { padding: 15px 5%; }
+            nav { display: none; }
+            .about-section { flex-direction: column; text-align: center; padding: 150px 5% 50px; }
+            .hero-big-text { font-size: 25vw; }
+            .circle-bg { width: 280px; height: 280px; }
+            .about-img { height: 380px; }
+            .social-links { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">HEMEX<span>_77</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#about">من أنا</a></li>
+                <li><a href="#">الجوائز</a></li>
+                <li><a href="#">الأعمال</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="btn-contact">تواصل معي</a>
+    </header>
+
+    <section class="hero" id="home">
+        <h1 class="hero-big-text">HEMEX</h1>
+        <img src="protofoliosize.png" alt="Hemex" class="hero-img">
+        <div class="bottom-fade"></div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-image-side">
+            <div class="circle-bg"></div>
+            <img src="3.png" alt="Mohamed" class="about-img">
+            <div class="stats-badge">
+                <h2>+15 مليون</h2>
+                <p>متابع عبر المنصات</p>
+            </div>
+        </div>
+
+        <div class="about-text-side">
+            <h3>أهلاً، أنا محمد <span>الظرافي</span></h3>
+            <p class="desc">
+                صانع محتوى على مواقع التواصل الاجتماعي، أقدم محتوى رياضي منها اخبار ومعلومات عامة في الجانب الرياضي والترفيهي، ولدي أكثر من 14 مليون متابع في مختلف المنصات (تيك توك، انستقرام، سناب، يوتيوب، فيس بوك) وجمهوري العربي والعالمي متفاعل جداً.
+            </p>
+            <div class="social-links">
+                <i class="fab fa-tiktok"></i>
+                <i class="fab fa-snapchat"></i>
+                <i class="fab fa-x-twitter"></i>
+                <i class="fab fa-youtube"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
